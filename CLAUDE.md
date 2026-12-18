@@ -18,8 +18,11 @@ python3 -m http.server 5174
 Puis ouvrir http://localhost:5174. En `file://`, la page reste blanche.
 
 ## Pilotage
-- Le travail est piloté par **un ticket GitHub** (une issue). Son numéro est donné au lancement de chaque session.
-- Lire le ticket : `gh issue view <n> --comments`.
+- Dépôt : https://github.com/oscarconstanza/blink
+- Le travail est piloté par **le ticket GitHub #1** : https://github.com/oscarconstanza/blink/issues/1
+- L'outil `gh` est installé dans `~/.local/bin/gh`. S'il n'est pas trouvé, lancer d'abord `export PATH="$HOME/.local/bin:$PATH"`.
+- Lire le ticket : `gh issue view 1 --comments`.
+- Ne jamais écrire `@quelquechose` dans un commentaire GitHub : ça notifie un vrai compte. Écrire « Agent développeur » ou « Agent testeur ».
 - Une branche et une Pull Request par lot : `lot-1-socle`, `lot-2-jeux`…
 - Vercel publie un aperçu pour chaque PR, puis redéploie le site en production à chaque merge sur `main`.
 
