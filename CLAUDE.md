@@ -25,6 +25,7 @@ Puis ouvrir http://localhost:5174. En `file://`, la page reste blanche.
 - Ne jamais écrire `@quelquechose` dans un commentaire GitHub : ça notifie un vrai compte. Écrire « Agent développeur » ou « Agent testeur ».
 - Une branche et une Pull Request par lot : `lot-1-socle`, `lot-2-jeux`…
 - Vercel publie un aperçu pour chaque PR, puis redéploie le site en production à chaque merge sur `main`.
+- Site en production : https://blink-oscar-463c.vercel.app (projet Vercel `blink`, équipe `oscar-463c`).
 
 ## Interdits
 - Ne jamais écrire le nom « Pulse » dans l'interface : c'est l'ancien nom.
